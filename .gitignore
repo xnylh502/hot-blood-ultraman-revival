@@ -1,0 +1,26 @@
+# 大体积安装包与临时逆向产出不入 Git（APK 请在 GitHub Releases 下载）
+*.apk
+*.aab
+*.xapk
+*.obb
+*.keystore
+*.jks
+*.tar
+*.zip
+
+# 个人存档、运行态数据与缓存
+*.sav
+user.db
+user_copy.db
+notices.db
+cookieFile.txt
+*.cache
+device_data/
+jadx_out/
+extracted_src/
+
+# Python / 系统临时文件
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db

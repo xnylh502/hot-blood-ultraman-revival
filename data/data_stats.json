@@ -1,0 +1,380 @@
+{
+  "AchieveDate.lua": {
+    "size_bytes": 51125,
+    "id_count": 0,
+    "sample_cn": [
+      "秘境模式",
+      "金币数量",
+      "关卡杀怪",
+      "充值金额",
+      "角色等级",
+      "技能等级",
+      "装备星级",
+      "装备强化等级"
+    ]
+  },
+  "ConExpData.lua": {
+    "size_bytes": 8070,
+    "id_count": 200,
+    "sample_cn": []
+  },
+  "DiamondSkillData.lua": {
+    "size_bytes": 3844,
+    "id_count": 30,
+    "sample_cn": [
+      "暴击倍数",
+      "已达到最大等级",
+      "普攻无视防御伤害",
+      "真实伤害",
+      "伤害",
+      "秒回复",
+      "最大生命值",
+      "回复生命"
+    ]
+  },
+  "EnemyCrazedData.lua": {
+    "size_bytes": 220765,
+    "id_count": 693,
+    "sample_cn": [
+      "精英海顿幼虫",
+      "能发出秒杀敌人的超巨型火球",
+      "宇宙大魔王",
+      "最终",
+      "巨钳星人精英",
+      "引以为豪的巨钳能瞬间粉碎敌人",
+      "海顿王精英",
+      "怪兽王精英"
+    ]
+  },
+  "EnemyPropData.lua": {
+    "size_bytes": 501299,
+    "id_count": 1573,
+    "sample_cn": [
+      "贝利亚",
+      "神一般的我是你无法战胜的",
+      "鸟巫师精英",
+      "你就是一只幸福的羊",
+      "炸弹人",
+      "快逃离炸弹的爆炸范围",
+      "愤怒龙精英",
+      "愤怒的恐龙"
+    ]
+  },
+  "EnemySkillsData.lua": {
+    "size_bytes": 25419,
+    "id_count": 151,
+    "sample_cn": [
+      "喷火龙技能",
+      "近身攻击",
+      "喷火龙普攻",
+      "蝙蝠技能",
+      "蝙蝠普攻",
+      "神牛技能",
+      "神牛普攻",
+      "冲撞攻击"
+    ]
+  },
+  "EquPropData.lua": {
+    "size_bytes": 28435,
+    "id_count": 84,
+    "sample_cn": [
+      "诺亚圣魂",
+      "泰罗圣魂",
+      "进阶",
+      "奥特之魂",
+      "诺亚圣靴",
+      "泰罗圣靴",
+      "奥特神靴",
+      "诺亚肩甲"
+    ]
+  },
+  "EquipBookData.lua": {
+    "size_bytes": 1437,
+    "id_count": 14,
+    "sample_cn": [
+      "攻击",
+      "生命",
+      "暴击",
+      "防御"
+    ]
+  },
+  "FamData.lua": {
+    "size_bytes": 58493,
+    "id_count": 100,
+    "sample_cn": [
+      "虚空",
+      "不需要击败小怪",
+      "奋勇向前",
+      "小怪伤害较高",
+      "注意躲避攻击",
+      "击败",
+      "封印秘境",
+      "胜利的曙光"
+    ]
+  },
+  "FamEnemyDate.lua": {
+    "size_bytes": 415316,
+    "id_count": 1324,
+    "sample_cn": [
+      "巨鸟重击",
+      "泰山压顶",
+      "超级合成兽",
+      "合成超兽",
+      "鸟人路障",
+      "鸟人墙壁",
+      "不倒翁",
+      "打得你直晃悠"
+    ]
+  },
+  "ForgeData.lua": {
+    "size_bytes": 1764,
+    "id_count": 25,
+    "sample_cn": []
+  },
+  "GiftData.lua": {
+    "size_bytes": 10579,
+    "id_count": 55,
+    "sample_cn": [
+      "宝箱"
+    ]
+  },
+  "GoodPropData.lua": {
+    "size_bytes": 21962,
+    "id_count": 130,
+    "sample_cn": [
+      "十级暴击宝石",
+      "暴击",
+      "九级暴击宝石",
+      "八级暴击宝石",
+      "七级暴击宝石",
+      "六级暴击宝石",
+      "五级暴击宝石",
+      "四级暴击宝石"
+    ]
+  },
+  "GuideData.lua": {
+    "size_bytes": 8699,
+    "id_count": 60,
+    "sample_cn": [
+      "超人杰克",
+      "趁着怪兽们还未集结完毕",
+      "在阻止它们的过程中搜集奥特曼套装吧",
+      "第一关开始",
+      "超级泰罗",
+      "杰克",
+      "很抱歉无法与你共同作战",
+      "当你集齐套装后我会助你一臂之力"
+    ]
+  },
+  "HeroPropData.lua": {
+    "size_bytes": 13956,
+    "id_count": 200,
+    "sample_cn": []
+  },
+  "HeroSkillsData.lua": {
+    "size_bytes": 20254,
+    "id_count": 108,
+    "sample_cn": [
+      "高速旋转引起飓风把大范围敌人卷到空中",
+      "造成伤害",
+      "奥义飓风",
+      "发射超级必杀激光对全屏敌人",
+      "十字死光",
+      "让周围敌人时间静止",
+      "并生成雷暴",
+      "狂暴之怒"
+    ]
+  },
+  "HonorRewardData.lua": {
+    "size_bytes": 854,
+    "id_count": 16,
+    "sample_cn": []
+  },
+  "HonorShopData.lua": {
+    "size_bytes": 2531,
+    "id_count": 32,
+    "sample_cn": []
+  },
+  "IOSNetActData.lua": {
+    "size_bytes": 1891,
+    "id_count": 11,
+    "sample_cn": [
+      "消费达人",
+      "买买买",
+      "花得越多",
+      "奖励越多",
+      "活动时间",
+      "日到",
+      "天天豪礼",
+      "每天充值领奖"
+    ]
+  },
+  "LevelData.lua": {
+    "size_bytes": 132998,
+    "id_count": 170,
+    "sample_cn": [
+      "终结谷之战",
+      "所有黑暗",
+      "生灵之主",
+      "宇宙大魔王",
+      "发出回响于终结谷里的恐怖笑声宣布地球",
+      "的末日即将到来",
+      "火焰领主",
+      "被宇宙大魔王赋予统御全宇宙火焰之地的"
+    ]
+  },
+  "LevelUpData.lua": {
+    "size_bytes": 576,
+    "id_count": 10,
+    "sample_cn": []
+  },
+  "LiBaoData.lua": {
+    "size_bytes": 251081,
+    "id_count": 2000,
+    "sample_cn": []
+  },
+  "LoginRewardData.lua": {
+    "size_bytes": 885,
+    "id_count": 14,
+    "sample_cn": []
+  },
+  "MaterialCostData.lua": {
+    "size_bytes": 254,
+    "id_count": 7,
+    "sample_cn": []
+  },
+  "NetActData.lua": {
+    "size_bytes": 7617,
+    "id_count": 47,
+    "sample_cn": [
+      "战斗狂人",
+      "通关任意难度的关卡可获得丰厚的奖励",
+      "活动时间",
+      "日到",
+      "体能测试",
+      "在线时间越长",
+      "获得奖励越多哦",
+      "住吧"
+    ]
+  },
+  "NewTipData.lua": {
+    "size_bytes": 1289,
+    "id_count": 9,
+    "sample_cn": [
+      "地狱关卡",
+      "全新玩法关卡",
+      "十秒过关",
+      "次受击",
+      "连击不断等你来战",
+      "通关精英关卡第一章",
+      "竞技场",
+      "你并不是一个人在战斗"
+    ]
+  },
+  "OnekeyCostData.lua": {
+    "size_bytes": 1212,
+    "id_count": 8,
+    "sample_cn": []
+  },
+  "ShopDate.lua": {
+    "size_bytes": 6556,
+    "id_count": 33,
+    "sample_cn": [
+      "道具",
+      "装备和金币掉落永久双倍",
+      "双倍掉率",
+      "永久每",
+      "秒恢复",
+      "最大生命值",
+      "回复生命",
+      "技能冷却时间永久缩短"
+    ]
+  },
+  "StrategyData.lua": {
+    "size_bytes": 635,
+    "id_count": 9,
+    "sample_cn": [
+      "战斗力的高低将影响实际伤害",
+      "狂暴之怒可阻止怪物的攻击",
+      "释放十字死光的时候无敌",
+      "多余的装备可用于进阶和合成",
+      "级以上套装拥有吸血属性",
+      "穿齐同一套装将解放新造型",
+      "进阶装备可提高装备等级上限",
+      "击败关卡"
+    ]
+  },
+  "SuitPropData.lua": {
+    "size_bytes": 2502,
+    "id_count": 14,
+    "sample_cn": [
+      "泰罗套装",
+      "赛文套装",
+      "艾斯套装",
+      "杰克套装"
+    ]
+  },
+  "SyntheticPropData.lua": {
+    "size_bytes": 372,
+    "id_count": 6,
+    "sample_cn": []
+  },
+  "TreasureData.lua": {
+    "size_bytes": 2879,
+    "id_count": 0,
+    "sample_cn": []
+  },
+  "VIPshuzhi.lua": {
+    "size_bytes": 1145,
+    "id_count": 9,
+    "sample_cn": []
+  },
+  "YbAttributeData.lua": {
+    "size_bytes": 22333,
+    "id_count": 30,
+    "sample_cn": [
+      "嘎次星人",
+      "幻影分身术什么的",
+      "自从我学会傀儡术后",
+      "这小奥特曼挺有意思的",
+      "傀儡人",
+      "中程",
+      "让敌人变成小奥特曼无法攻击",
+      "傀儡术"
+    ]
+  },
+  "YbJbAttributeData.lua": {
+    "size_bytes": 189,
+    "id_count": 4,
+    "sample_cn": []
+  },
+  "YbLevelExpData.lua": {
+    "size_bytes": 10798,
+    "id_count": 200,
+    "sample_cn": []
+  },
+  "YbRelationData.lua": {
+    "size_bytes": 2001,
+    "id_count": 0,
+    "sample_cn": [
+      "终极",
+      "贝利亚",
+      "导弹",
+      "冰火",
+      "拳王",
+      "杰顿",
+      "暴君",
+      "吸血蝙蝠"
+    ]
+  },
+  "YbSizeData.lua": {
+    "size_bytes": 389,
+    "id_count": 7,
+    "sample_cn": []
+  },
+  "YbStarData.lua": {
+    "size_bytes": 4200,
+    "id_count": 30,
+    "sample_cn": []
+  }
+}
